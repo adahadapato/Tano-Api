@@ -1,0 +1,11 @@
+@Tano.Presentation_HostAddress = http://localhost:5118
+
+GET {{Tano.Presentation_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Tano.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
